@@ -3,11 +3,15 @@
 		"authors": [
 			"Candalua",
 			"Conky77",
-			"GatoSelvadego"
+			"GatoSelvadego",
+			"Vajotwo"
 		]
 	},
 	"intersection-desc": "Mostra un elenco puntato coi elementi piassè reçenti inserìi in te na categoria o ne l'union de più categorie",
 	"intersection_toomanycats": "Error: Ghe xe massa categorie!",
 	"intersection_noresults": "Nisuna pàgina ƚa sodisfa i to criteri.",
-	"intersection_noincludecats": "Error: Te ghè da inclùdar almanco na categoria opure specificar un namespace."
+	"intersection_noincludecats": "Error: Te ghè da inclùdar almanco na categoria opure specificar un namespace.",
+	"intersection_pcerror": "Sto elenco no’l se połe mostrar parché i server i xe soracargà. Reprova pì vanti.",
+	"intersection-category": "Pàjine che dopara l’estension DynamicPageList",
+	"intersection-category-desc": "Ła pàjina ła include un tag <code>&lt;DynamicPageList&gt;</code>"
 }
