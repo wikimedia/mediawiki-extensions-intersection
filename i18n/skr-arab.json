@@ -4,5 +4,11 @@
 			"Tauqeerkhansurani"
 		]
 	},
+	"intersection-desc": "کہیں زمرے وچ موجود حالیہ شئیاں دی گولی تندیر ݙکھیندے، یا کئی زمریاں دا تقاطع۔",
+	"intersection_toomanycats": "غلطی: ٻہوں سارے زمرے!",
+	"intersection_noresults": "کوئی صفحہ ایں معیار تے پورا نئیں اتردا۔",
+	"intersection_noincludecats": "غلطی: تہاکوں گھٹ توں گھٹ ہک زمرہ شامل کرݨا پوسی، یا ناں جاہ متعین کرݨی پوسی!",
+	"intersection_pcerror": "ایہ فہرست نئیں ݙکھائی ونڄ سڳدی کیوں جو سروراں تے ٻہوں بوجھ ہے۔ مہربانی کر کے بعد وچ ول کوشش کرو۔",
+	"intersection-category": "DynamicPageList توسیع ورتݨ آلے صفحے",
 	"intersection-category-desc": "ورقے وچ <code>&lt;DynamicPageList&gt;</code> ٹیگ شامل ہے"
 }
